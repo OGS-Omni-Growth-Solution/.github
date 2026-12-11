@@ -1,5 +1,6 @@
-
 <div align="center">
+
+<img src="../public/OGS-banner.jpeg" alt="OGS — Omni Growth Solutions Banner" width="100%" />
 
 # OGS
 ### OMNI GROWTH SOLUTIONS
