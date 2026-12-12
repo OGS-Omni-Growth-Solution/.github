@@ -2,56 +2,60 @@
 
 <img src="../public/OGS-banner.jpeg" alt="OGS — Omni Growth Solutions Banner" width="100%" />
 
-# OGS
-### OMNI GROWTH SOLUTIONS
-
-**Technology that drives growth.**
-
-Software Development · Artificial Intelligence · Automation
+**Tecnología que impulsa el crecimiento de empresas y comunidades.**
 
 </div>
 
 ---
 
-## About Us
+```text
+   ____   _____  _____
+  / __ \ / ____|/ ____|   org      :: Omni Growth Solutions
+ | |  | | |  __| (___     enfoque  :: Software · IA · Automatización
+ | |  | | | |_ |\___ \    para     :: Empresas y comunidades
+ | |__| | |__| |____) |   contacto :: ogsolutions.agency@gmail.com
+  \____/ \_____|_____/
+```
 
-**Omni Growth Solutions (OGS)** is a technology company focused on developing intelligent digital solutions that empower businesses to grow, innovate, and evolve.
+## Sobre nosotros
 
-We transform ideas into technology through software engineering, artificial intelligence, and intelligent automation.
+**Omni Growth Solutions (OGS)** desarrolla soluciones digitales claras, escalables y sostenibles para **empresas y comunidades** que buscan evolucionar con tecnología.
 
-## Our Expertise
+Transformamos necesidades reales en productos útiles mediante ingeniería de software, inteligencia artificial y automatización.
 
-| Area | Description |
-|---|---|
-| Software Development | Custom applications, platforms, and scalable software solutions. |
-| Artificial Intelligence | AI-powered applications, intelligent systems, and integrations. |
-| Automation | Workflow automation and business process optimization. |
-| Digital Solutions | Innovative technology solutions for modern businesses. |
+## Qué construimos
 
-## Our Approach
+```text
+ogs/
+├── software/         Aplicaciones, plataformas y sistemas a medida
+├── ia/               Soluciones e integraciones impulsadas por IA
+├── automatizacion/   Optimización de procesos y flujos de trabajo
+└── comunidades/      Herramientas digitales para conectar y escalar
+```
 
-- **Innovation:** We explore and apply emerging technologies.
-- **Quality:** We prioritize reliable and maintainable solutions.
-- **Scalability:** We build with long-term growth in mind.
-- **Impact:** We focus on solving real-world business challenges.
+## Cómo trabajamos
 
-## Our Projects
+```text
+┌───────────┐    ┌────────────┐    ┌────────────────┐    ┌─────────────┐
+│ Necesidad │ ─▶ │ Ingeniería │ ─▶ │ Automatización │ ─▶ │ Crecimiento │
+└───────────┘    └────────────┘    └────────────────┘    └─────────────┘
+```
 
-Explore our repositories to discover the software, tools, and digital solutions developed by OGS.
+- **Claridad:** Soluciones pensadas para ser útiles, mantenibles y fáciles de adoptar.
+- **Escala:** Arquitectura preparada para acompañar el crecimiento a largo plazo.
+- **Impacto:** Enfoque práctico orientado a resolver problemas reales.
 
-## Connect With Us
+## Proyectos
 
-- Website: Coming soon
-- LinkedIn: Coming soon
-- Email: ogsolutions.agency@gmail.com
+Explora nuestros repositorios para conocer el software, las herramientas y las soluciones digitales que desarrollamos en OGS.
+
+## Contacto
+
+- **Email:** [ogsolutions.agency@gmail.com](mailto:ogsolutions.agency@gmail.com)
 
 ---
 
-<div align="center">
-
-**OGS — Omni Growth Solutions**
-
-*Building technology. Empowering growth.*
-
-</div>
-
+```text
+$ ogs --mission
+> Construyendo tecnología. Impulsando el crecimiento.
+```
